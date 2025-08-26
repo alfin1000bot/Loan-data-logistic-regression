@@ -1,0 +1,701 @@
+gender,married,education,self_employed,property_area,credit_history,loan_status
+Male,No,Graduate,Yes,Rural,No,Approved
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Urban,Yes,Rejected
+Male,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Urban,Yes,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Male,No,Not Graduate,Yes,Rural,Yes,Rejected
+Male,Yes,Graduate,No,Semiurban,No,Rejected
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,Yes,Rural,Yes,Rejected
+Male,No,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,No,Approved
+Female,No,Graduate,No,Urban,Yes,Approved
+Female,No,Graduate,Yes,Semiurban,No,Approved
+Male,No,Graduate,No,Urban,Yes,Approved
+Female,No,Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,No,Urban,No,Approved
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Not Graduate,No,Rural,No,Rejected
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,Yes,Rejected
+Female,No,Graduate,No,Urban,Yes,Rejected
+Male,Yes,Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Graduate,Yes,Urban,No,Approved
+Female,Yes,Not Graduate,No,Semiurban,No,Approved
+Female,No,Not Graduate,Yes,Rural,No,Approved
+Female,No,Not Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Male,No,Graduate,No,Rural,No,Approved
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,No,Urban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Rejected
+Female,No,Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,No,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Semiurban,Yes,Rejected
+Female,Yes,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Approved
+Male,No,Graduate,No,Urban,Yes,Rejected
+Female,No,Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,No,Rural,No,Approved
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Rejected
+Male,No,Graduate,Yes,Urban,Yes,Rejected
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,No,Urban,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,No,Urban,Yes,Rejected
+Female,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,No,Approved
+Female,No,Not Graduate,No,Semiurban,Yes,Rejected
+Male,No,Not Graduate,Yes,Rural,No,Approved
+Female,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Rejected
+Male,No,Not Graduate,Yes,Semiurban,No,Approved
+Female,No,Graduate,No,Urban,Yes,Rejected
+Male,No,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,No,Semiurban,Yes,Rejected
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Rejected
+Female,No,Graduate,No,Urban,Yes,Rejected
+Female,No,Graduate,Yes,Urban,No,Approved
+Female,Yes,Graduate,No,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Rural,No,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Female,Yes,Not Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Not Graduate,No,Rural,No,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,No,Approved
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,Yes,Urban,No,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,No,Not Graduate,No,Urban,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Rural,No,Approved
+Female,No,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Not Graduate,No,Rural,Yes,Rejected
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Graduate,No,Rural,No,Rejected
+Female,Yes,Graduate,Yes,Rural,No,Approved
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,No,Urban,Yes,Rejected
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Graduate,Yes,Urban,Yes,Rejected
+Male,No,Graduate,No,Semiurban,No,Approved
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Not Graduate,No,Urban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Rejected
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Male,No,Graduate,Yes,Rural,No,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,No,Approved
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Urban,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,No,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Rejected
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Rejected
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Graduate,Yes,Rural,No,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,No,Urban,No,Approved
+Male,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,No,Urban,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Graduate,No,Rural,No,Rejected
+Male,No,Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,No,Urban,Yes,Approved
+Female,No,Not Graduate,No,Urban,No,Rejected
+Female,No,Graduate,No,Rural,No,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Rural,Yes,Rejected
+Male,No,Not Graduate,Yes,Rural,No,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,No,Not Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,No,Urban,Yes,Approved
+Male,No,Not Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Rejected
+Male,Yes,Not Graduate,No,Semiurban,No,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Rejected
+Male,No,Not Graduate,No,Urban,Yes,Rejected
+Male,No,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Graduate,Yes,Semiurban,No,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,No,Urban,No,Approved
+Male,No,Not Graduate,No,Urban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,Yes,Semiurban,Yes,Rejected
+Female,No,Graduate,Yes,Urban,No,Approved
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Rejected
+Male,Yes,Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Not Graduate,Yes,Rural,Yes,Rejected
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,No,Rural,No,Approved
+Female,Yes,Graduate,No,Urban,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Rejected
+Male,Yes,Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Rejected
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Not Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Graduate,No,Urban,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Graduate,No,Urban,No,Rejected
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,No,Graduate,Yes,Urban,Yes,Rejected
+Female,Yes,Graduate,No,Rural,Yes,Rejected
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Rural,No,Rejected
+Male,No,Graduate,No,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,No,Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Graduate,Yes,Rural,No,Rejected
+Female,Yes,Graduate,No,Urban,Yes,Rejected
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Male,No,Not Graduate,No,Semiurban,No,Rejected
+Male,No,Graduate,No,Urban,No,Rejected
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Male,No,Not Graduate,Yes,Semiurban,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Rural,No,Approved
+Male,No,Graduate,No,Urban,Yes,Rejected
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Rural,Yes,Rejected
+Female,Yes,Graduate,Yes,Urban,No,Approved
+Female,No,Graduate,No,Semiurban,No,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,No,Urban,Yes,Rejected
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,No,Rural,No,Rejected
+Female,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Urban,No,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,No,Urban,No,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,No,Approved
+Male,No,Graduate,No,Semiurban,No,Approved
+Female,No,Graduate,No,Rural,Yes,Approved
+Male,No,Graduate,Yes,Urban,Yes,Rejected
+Female,No,Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Urban,No,Approved
+Female,No,Not Graduate,No,Urban,No,Approved
+Female,No,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Rural,Yes,Rejected
+Female,No,Graduate,No,Urban,Yes,Rejected
+Male,Yes,Graduate,No,Rural,Yes,Rejected
+Female,No,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Graduate,No,Semiurban,Yes,Rejected
+Male,No,Not Graduate,No,Urban,No,Rejected
+Male,No,Graduate,No,Rural,Yes,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Rejected
+Female,No,Not Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,No,Urban,Yes,Approved
+Male,No,Not Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Urban,No,Rejected
+Female,No,Graduate,Yes,Urban,No,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Male,No,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,No,Graduate,Yes,Rural,Yes,Rejected
+Male,Yes,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Rejected
+Female,Yes,Graduate,Yes,Rural,No,Rejected
+Male,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Female,No,Graduate,No,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Not Graduate,Yes,Urban,No,Approved
+Female,No,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,No,Graduate,No,Urban,Yes,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Female,No,Not Graduate,No,Urban,No,Rejected
+Male,No,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,No,Urban,No,Approved
+Male,No,Not Graduate,Yes,Semiurban,Yes,Rejected
+Female,Yes,Graduate,No,Urban,No,Approved
+Female,Yes,Not Graduate,Yes,Rural,Yes,Rejected
+Male,Yes,Graduate,Yes,Rural,No,Rejected
+Female,No,Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Not Graduate,Yes,Rural,Yes,Rejected
+Female,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Not Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,No,Approved
+Male,No,Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Rural,No,Rejected
+Male,No,Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,No,Approved
+Female,Yes,Graduate,Yes,Rural,No,Approved
+Male,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Female,No,Not Graduate,No,Urban,No,Approved
+Male,Yes,Not Graduate,No,Urban,No,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Rejected
+Female,No,Not Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Female,No,Graduate,Yes,Semiurban,No,Approved
+Female,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Graduate,No,Urban,Yes,Approved
+Female,Yes,Not Graduate,No,Urban,Yes,Approved
+Male,Yes,Graduate,No,Urban,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,No,Approved
+Female,Yes,Graduate,No,Urban,No,Rejected
+Male,No,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,No,Approved
+Female,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Graduate,No,Urban,No,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Female,No,Graduate,No,Rural,Yes,Rejected
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,No,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,Yes,Rejected
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Graduate,No,Urban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,No,Approved
+Male,No,Not Graduate,No,Urban,Yes,Rejected
+Male,No,Graduate,Yes,Urban,No,Approved
+Female,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Male,No,Not Graduate,No,Semiurban,Yes,Approved
+Male,No,Graduate,No,Rural,No,Approved
+Male,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Semiurban,No,Approved
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Female,No,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Graduate,Yes,Urban,No,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Rejected
+Female,No,Graduate,No,Rural,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Urban,No,Approved
+Female,No,Graduate,No,Semiurban,Yes,Rejected
+Female,No,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,No,Rejected
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,No,Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,No,Semiurban,No,Rejected
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Male,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Urban,Yes,Approved
+Female,No,Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Rural,No,Rejected
+Male,No,Graduate,No,Rural,Yes,Rejected
+Male,No,Not Graduate,Yes,Rural,No,Approved
+Female,No,Not Graduate,Yes,Rural,No,Approved
+Male,No,Not Graduate,No,Urban,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Not Graduate,No,Urban,Yes,Approved
+Female,No,Graduate,No,Urban,Yes,Approved
+Male,No,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,No,Urban,Yes,Rejected
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Rural,No,Rejected
+Female,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,No,Rural,No,Approved
+Male,No,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,No,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Graduate,No,Urban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Male,No,Graduate,Yes,Urban,No,Approved
+Male,Yes,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Female,Yes,Not Graduate,Yes,Urban,No,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Graduate,No,Urban,Yes,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,No,Approved
+Female,No,Graduate,No,Rural,Yes,Rejected
+Female,Yes,Graduate,Yes,Rural,No,Rejected
+Male,No,Graduate,No,Urban,Yes,Rejected
+Male,No,Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Rural,No,Rejected
+Male,Yes,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Graduate,No,Semiurban,No,Approved
+Male,No,Not Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,No,Not Graduate,No,Semiurban,No,Rejected
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Male,No,Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Male,No,Graduate,No,Semiurban,No,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Not Graduate,Yes,Rural,No,Approved
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,Yes,Urban,Yes,Rejected
+Male,No,Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,No,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Not Graduate,No,Urban,No,Approved
+Male,Yes,Graduate,No,Rural,No,Rejected
+Male,No,Graduate,Yes,Rural,No,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Graduate,No,Urban,No,Approved
+Male,No,Not Graduate,Yes,Semiurban,No,Rejected
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,No,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Graduate,No,Urban,No,Approved
+Female,No,Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,No,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Rejected
+Female,No,Not Graduate,No,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Not Graduate,No,Urban,Yes,Approved
+Female,No,Not Graduate,No,Rural,No,Approved
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Rejected
+Female,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Semiurban,Yes,Rejected
+Male,No,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Male,No,Graduate,No,Urban,No,Approved
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Female,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Graduate,No,Urban,Yes,Rejected
+Male,No,Graduate,No,Rural,No,Rejected
+Female,No,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,No,Approved
+Male,No,Not Graduate,No,Urban,Yes,Rejected
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,No,Urban,No,Rejected
+Male,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,No,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Graduate,No,Semiurban,Yes,Rejected
+Female,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,Yes,Semiurban,No,Approved
+Male,No,Graduate,No,Urban,Yes,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Rejected
+Male,No,Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Urban,No,Approved
+Female,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Urban,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Graduate,No,Rural,Yes,Rejected
+Female,Yes,Not Graduate,No,Urban,No,Approved
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Urban,Yes,Rejected
+Female,No,Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Urban,No,Approved
+Female,No,Not Graduate,No,Urban,Yes,Rejected
+Male,Yes,Graduate,Yes,Urban,No,Approved
+Male,No,Graduate,Yes,Rural,Yes,Rejected
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,No,Urban,Yes,Approved
+Male,Yes,Graduate,No,Rural,Yes,Rejected
+Female,Yes,Not Graduate,Yes,Rural,No,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Rejected
+Female,No,Graduate,Yes,Urban,No,Rejected
+Male,Yes,Graduate,Yes,Semiurban,Yes,Rejected
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Rejected
+Female,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Rural,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Urban,No,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Male,No,Not Graduate,Yes,Urban,No,Approved
+Female,No,Not Graduate,Yes,Semiurban,Yes,Rejected
+Male,No,Not Graduate,No,Urban,No,Approved
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Graduate,No,Semiurban,Yes,Rejected
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,No,Urban,Yes,Approved
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Male,Yes,Graduate,No,Semiurban,No,Approved
+Female,Yes,Graduate,No,Semiurban,Yes,Rejected
+Female,No,Graduate,No,Urban,No,Approved
+Male,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,Yes,Urban,Yes,Rejected
+Female,Yes,Not Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Graduate,No,Semiurban,Yes,Rejected
+Male,No,Not Graduate,Yes,Semiurban,Yes,Rejected
+Female,No,Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Graduate,No,Semiurban,Yes,Rejected
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,No,Semiurban,Yes,Rejected
+Female,No,Graduate,Yes,Semiurban,Yes,Approved
+Female,Yes,Not Graduate,No,Rural,No,Rejected
+Female,Yes,Not Graduate,No,Urban,No,Approved
+Female,No,Not Graduate,No,Urban,Yes,Approved
+Male,No,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Graduate,No,Rural,Yes,Rejected
+Female,No,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Graduate,Yes,Rural,Yes,Rejected
+Male,Yes,Not Graduate,No,Semiurban,Yes,Rejected
+Female,No,Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,Yes,Semiurban,Yes,Rejected
+Male,Yes,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,No,Approved
+Female,Yes,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Female,Yes,Not Graduate,Yes,Semiurban,No,Approved
+Male,No,Not Graduate,Yes,Urban,Yes,Rejected
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Graduate,Yes,Rural,Yes,Rejected
+Female,No,Graduate,No,Urban,Yes,Approved
+Male,Yes,Graduate,No,Urban,No,Approved
+Male,No,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Graduate,No,Rural,No,Rejected
+Female,No,Not Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Approved
+Female,No,Graduate,No,Rural,Yes,Approved
+Female,Yes,Graduate,No,Urban,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Female,Yes,Graduate,Yes,Rural,Yes,Rejected
+Male,Yes,Graduate,Yes,Rural,No,Approved
+Female,Yes,Not Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,No,Urban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Semiurban,Yes,Rejected
+Male,Yes,Graduate,Yes,Rural,No,Rejected
+Female,No,Graduate,No,Semiurban,Yes,Approved
+Male,Yes,Graduate,No,Rural,No,Rejected
+Male,No,Not Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Rural,Yes,Approved
+Male,No,Not Graduate,No,Semiurban,No,Approved
+Female,No,Graduate,No,Urban,Yes,Rejected
+Male,No,Graduate,Yes,Urban,Yes,Rejected
+Male,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,No,Rural,Yes,Approved
+Female,No,Not Graduate,No,Rural,No,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,No,Graduate,No,Rural,No,Approved
+Male,No,Not Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,No,Not Graduate,Yes,Urban,Yes,Approved
+Male,No,Graduate,Yes,Semiurban,Yes,Approved
+Male,No,Not Graduate,No,Rural,Yes,Approved
+Female,Yes,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Male,Yes,Not Graduate,Yes,Semiurban,No,Rejected
+Male,No,Graduate,Yes,Rural,No,Approved
+Male,Yes,Graduate,Yes,Rural,No,Rejected
+Female,Yes,Graduate,Yes,Semiurban,No,Rejected
+Female,No,Not Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,No,Urban,Yes,Approved
+Female,Yes,Graduate,No,Urban,Yes,Rejected
+Male,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,No,Not Graduate,Yes,Rural,Yes,Approved
+Female,Yes,Graduate,Yes,Urban,Yes,Approved
+Female,No,Graduate,Yes,Urban,Yes,Approved
+Female,No,Not Graduate,Yes,Rural,Yes,Approved
+Female,No,Graduate,Yes,Urban,Yes,Rejected
+Male,No,Not Graduate,No,Rural,Yes,Approved
+Male,Yes,Graduate,Yes,Rural,Yes,Approved
+Female,No,Not Graduate,No,Rural,Yes,Rejected
+Male,Yes,Graduate,No,Semiurban,Yes,Approved
+Female,No,Graduate,No,Semiurban,Yes,Rejected
+Female,Yes,Not Graduate,No,Semiurban,No,Approved
+Male,No,Graduate,Yes,Rural,Yes,Approved
+Male,Yes,Not Graduate,No,Rural,Yes,Rejected
+Female,Yes,Graduate,No,Semiurban,No,Approved
+Female,No,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Rural,Yes,Rejected
+Male,No,Not Graduate,Yes,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Urban,Yes,Approved
+Female,Yes,Graduate,No,Rural,Yes,Rejected
+Female,No,Graduate,No,Rural,Yes,Approved
+Male,Yes,Not Graduate,Yes,Urban,No,Approved
+Female,Yes,Not Graduate,No,Urban,Yes,Rejected
+Female,No,Not Graduate,Yes,Semiurban,Yes,Approved
+Male,Yes,Graduate,Yes,Semiurban,Yes,Rejected
